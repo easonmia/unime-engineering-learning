@@ -102,3 +102,9 @@ DOMContentLoaded
 **独立练习：** 在单独的本地练习文件中，写一个外部脚本设置 `window.demoReady = true`，在 DOMContentLoaded 回调打印该值。分别比较普通脚本、defer、async。需要浏览器验证时再做，不在生产主题里实验。
 
 **工作表达：** “我先检查依赖顺序，为外部脚本增加 defer，保留现有初始化方式，通过回归测试和静态检查，并记录尚未执行浏览器验收。” 这比只说“我优化了网站性能”更准确。
+
+## 代码与审阅证据
+
+- [本次修复 PR #14](https://github.com/easonmia/Shopify-Project/pull/14)
+- [主题修复提交 44e51ea](https://github.com/easonmia/Shopify-Project/commit/44e51ea)
+- 提交代码不代表草稿已上传；浏览器验收仍按既定顺序后置。
