@@ -22,3 +22,4 @@
 ## 后续案例
 
 - [09：文字对比度、默认配色回归测试与验证边界](09-teaser-contrast.md)
+- [10：开发商店支付诊断与纠正错误假设](10-development-store-payment-diagnosis.md)
